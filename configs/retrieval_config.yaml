@@ -1,0 +1,12 @@
+retrieval:
+  sparse: bm25
+  dense: bge-small
+  top_k: 20
+
+rerank:
+  mode: listwise
+  top_k: 5
+
+generation:
+  answer_with_citations: true
+  allow_no_answer: true
